@@ -1,0 +1,35 @@
+<!-- page that contains the input form -->
+{% extends "base.html" %}
+{% block content %}
+<h2>cheese burger</h2>
+<form method="POST">
+<div>
+<label for="like">do you like cheese burgers?</label>
+<input type="text" id="like" name="like" >
+</div>
+<div>
+<label for="quan">How many would you like to eat right now?</label>
+<input type="number" id="quan" name="quan" min="1" max="10" >
+</div>
+<div>
+<label for="comments">What is your favorite thing about chesse burgers?</label>
+<textarea id="comments" name="comments" rows="4"></textarea>
+</div>
+<div>
+<label for="place">What is your favorite place to get cheese burgers?</label>
+<select id="place" name="place" required>
+<option value="Mcdonalds">Mcdonalds</option>
+<option value="Burger King">Burger King</option>
+<option value="Wendy's">Wendy's</option>
+<option value="Five Guys">Five Guys</option>
+<option value="Shake Shack">Shake Shack</option>
+<option value="other">Other</option>
+</select>
+</div>
+<div>
+<label for="accommodations">Favorite toppings on cheese burgers?</label>
+<textarea id="accommodations" name="accommodations" ></textarea>
+</div>
+<button type="submit">Save Profile</button>
+</form>
+{% endblock %}
